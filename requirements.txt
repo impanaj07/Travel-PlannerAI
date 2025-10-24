@@ -1,0 +1,8 @@
+flask==3.0.3
+python-dotenv==1.0.1
+pydantic==2.8.2
+openai==1.51.0
+crewai==0.51.0
+requests==2.32.3
+uvicorn==0.30.6
+streamlit==1.37.0
